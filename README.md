@@ -6,8 +6,7 @@ An endless runner about a chicken in sunglasses and an uncle with a chappal. You
 
 **[Play →](https://yashraj-ghemud.github.io/bhagg-murgi-bhaag/)**
 
-<img src=".github/readme-assets/screen.jpg" alt="Screenshot of Bhaag Murgi, Bhaag!" width="49%">
-<img src=".github/readme-assets/screen2.jpg" alt="Screenshot of Bhaag Murgi, Bhaag!" width="49%">
+<img src=".github/readme-assets/screen.jpg" alt="Screenshot of Bhaag Murgi, Bhaag!" width="48%"> <img src=".github/readme-assets/screen2.jpg" alt="Screenshot of Bhaag Murgi, Bhaag!" width="48%">
 
 - A 3D street that never ends and an uncle who never gives up.
 - Works with a keyboard or a thumb.
